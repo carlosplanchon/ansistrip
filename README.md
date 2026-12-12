@@ -8,7 +8,7 @@
 [![PyPI version](https://img.shields.io/pypi/v/ansistrip.svg)](https://pypi.org/project/ansistrip/)
 [![Python versions](https://img.shields.io/pypi/pyversions/ansistrip.svg)](https://pypi.org/project/ansistrip/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/carlosplanchon/ansistrip)
+[![DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-0394de.svg?labelColor=1e1b1b)](https://deepwiki.com/carlosplanchon/ansistrip)
 
 ## Installation
 ### Install with uv:
