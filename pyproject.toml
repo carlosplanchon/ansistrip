@@ -7,7 +7,7 @@ name = "ansistrip"
 version = "0.3.0"
 description = "Mini-lib to strip ANSI escape codes from strings"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 
 license = "MIT"
 license-files = ["LICENSE"]
@@ -18,11 +18,11 @@ classifiers = [
   "Topic :: Software Development :: Libraries :: Python Modules",
   "Topic :: Terminals",
   "Programming Language :: Python :: 3",
-  "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
   "Typing :: Typed",
 ]
 
@@ -43,14 +43,14 @@ include = ["ansistrip*"]
 
 [tool.black]
 line-length = 88
-target-version = ["py310", "py311", "py312", "py313", "py314"]
+target-version = ["py311", "py312", "py313", "py314", "py315"]
 
 [tool.isort]
 profile = "black"
 line_length = 88
 
 [tool.mypy]
-python_version = "3.10"
+python_version = "3.11"
 warn_return_any = true
 warn_unused_configs = true
 disallow_untyped_defs = true
