@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ansistrip"
-version = "0.3.0"
+version = "0.4.0"
 description = "Mini-lib to strip ANSI escape codes from strings"
 readme = "README.md"
 requires-python = ">=3.11"
